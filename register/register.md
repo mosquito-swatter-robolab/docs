@@ -1,6 +1,6 @@
 # 팀프로젝트 산출물 목록 | 야간 침실 모기 요격 시뮬레이션
 
-산출물 목록 · 작성 gm(초안 보조 Codex) · 검토 gm 예정 · 상태 초안 · v0.6 · 개정일 2026-11-25
+산출물 목록 · 작성 gm(초안 보조 Codex · 개정 보조 haiku 5.5) · 검토 gm 예정 · 상태 초안 · v0.13 · 개정일 2026-11-30
 
 ## 필요한 문서 찾기
 
@@ -8,16 +8,19 @@
 
 | 일차 | ID | 산출물 | 실무 명칭 | 스테이지 | 책임자 | 검토자 | 상태 | 버전 | 관련 ID | 작업 파일 경로 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | D02 | 팀 차터 | Project Charter | 01 | gm · PM | gm 예정 | 초안 | v0.6 | D01, D03 | [차터](../charter/charter.md) |
-| 1 | — | 산출물 목록 | Deliverables Register | 01 | gm · PM | gm 예정 | 초안 | v0.6 | D01~D08 | [산출물 목록](register.md) |
-| 2 | D01 | 문제 정의서 | Problem Statement | 01 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.6 | D02, D03 | [문제 정의서](../problem-statement/problem-statement.md) |
-| 3 | D03 | 요구사항 명세 | PRD / SRS | 02 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.7 | R-01~R-10 | [요구사항 명세](../requirements/requirements.md) |
-| 4 | D06 | 시스템 구조·인터페이스 | System Architecture / ICD | 03 | gm · 설계 | gm 예정 | 초안 · 검토 대기 | v0.3 | R-01~R-07 | [시스템 구조](../architecture/architecture.md) |
-| 4 | D07 | 장면 구성표 | BOM 대응 | 03 | gm · 시뮬레이션 | gm 예정 | 제출본 · 검토 대기 | v0.5 | R-01, R-02, R-04~R-07 | [장면 구성표](../scene-inventory/scene-inventory.md) |
-| 4 | D08 | 안전 개념 | Safety Concept | 03 | gm · 시뮬레이션 | gm 예정 | 초안 · 검토 대기 | v0.3 | R-02, R-04~R-06 | [안전 개념](../safety-concept/safety-concept.md) |
+| 1 | D02 | 팀 차터 | Project Charter | 01 | gm · PM | gm 예정 | 초안 | v0.7 | D01, D03 | [차터](../charter/charter.md) |
+| 1 | — | 산출물 목록 | Deliverables Register | 01 | gm · PM | gm 예정 | 초안 | v0.13 | D01~D11 | [산출물 목록](./register.md) |
+| 2 | D01 | 문제 정의서 | Problem Statement | 01 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.7 | D02, D03 | [문제 정의서](../problem-statement/problem-statement.md) |
+| 3 | D03 | 요구사항 명세 | PRD / SRS | 02 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.11 | R-01~R-14 | [요구사항 명세](../requirements/requirements.md) |
+| 4 | D06 | 시스템 구조·인터페이스 | System Architecture / ICD | 03 | gm · 설계 | gm 예정 | 초안 · 검토 대기 | v0.8 | R-01~R-14 | [시스템 구조](../architecture/architecture.md) |
+| 4 | D07 | 장면 구성표 | BOM 대응 | 03 | gm · 시뮬레이션 | gm 예정 | 초안 · 검토 대기 | v0.5 | R-01, R-02, R-04~R-07 | [장면 구성표](../scene-inventory/scene-inventory.md) |
+| 4 | D08 | 안전 개념 | Safety Concept | 03 | gm · 시뮬레이션 | gm 예정 | 초안 · 검토 대기 | v0.9 | R-02, R-04~R-06, R-08, R-11~R-14 | [안전 개념](../safety-concept/safety-concept.md) |
 | 4 | 장면 v0 | MJCF, 스크린샷, 확인 출력 | MuJoCo 장면 | 03 | gm · 시뮬레이션 | gm 예정 | XML 재로드 확인 · 검토 대기 | `clearance` | D07, D08 | [XML](../scenes/bedroom-v0.xml) · [스크린샷](../scenes/bedroom-v0.png) · [확인 출력](../scenes/bedroom-v0-check.json) |
-| 5 | D04 | 테스트 시나리오·추적표 | Traceability Matrix | 02 | gm · QA | gm 예정 | 초안 · 검토 대기 | v0.5 | R-01~R-10 / T-01~T-09 | [테스트 계획](../test-plan/test-plan.md) |
-| 5 | D05 | 일정·작업 분해·위험 목록 | Project Plan / Risk Register | 02 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.4 | D02~D04 | [일정·위험 목록](../schedule-risks/schedule-risks.md) |
+| 5 | D04 | 테스트 시나리오·추적표 | Traceability Matrix | 02 | gm · QA | gm 예정 | 초안 · 검토 대기 | v0.10 | R-01~R-14 / T-01~T-24 | [테스트 계획](../test-plan/test-plan.md) |
+| 5 | D05 | 일정·작업 분해·위험 목록 | Project Plan / Risk Register | 02 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.7 | D02~D04, D08, D10 | [일정·위험 목록](../schedule-risks/schedule-risks.md) |
+| 5 | D09 | 기능 분해서 | Functional Decomposition | 03 | gm · 설계 | gm 예정 | 초안 · 검토 대기 | v0.6 | D03, D04, D05, D06, D08, D10, D11 · R-01~R-14 | [기능 분해서](../functions/functions.md) |
+| 5 | D10 | 개념 설계서 | Concept Design | 03 | gm · 설계 | gm 예정 | 초안 · 검토 대기 · 선택 ③ (사용자 확정) | v0.5 | D01, D02, D03, D04, D05, D06, D07, D08, D09 | [개념 설계서](../concept/concept.md) |
+| 5 | D11 | 개발 환경 명세 | Development Environment Spec | 03 | gm | 사용자 승인 (head 경유) | 승인 · v0.3 그대로 사용 | v0.3 | D06, D07 | [개발 환경 명세](../environment/environment.md) |
 
 ## 1일차 저장소와 실행 환경
 
@@ -32,3 +35,17 @@
 기준 배치의 100가지 시험 상황에서 진입 전 포획 35회, 보호 구역 진입 36회, 미결 29회였다. 보호 구역 접촉·팔 간 접촉·동작 한계 위반은 각각 0건이었다. 내부 목표는 진입 31회 이하이며 강한 포충등의 진입은 32회였다. 강의 인수 기준은 미정이다. [비교 실험 기록](../evidence/README.md#동일-시드-100개-비교) · [시드별 결과](../evidence/bedroom-comparison.csv)
 
 1일차 제출 항목은 차터, 산출물 목록, 공유 저장소 주소다. 2~5일차 초안도 네 팔 침실 실험을 반영했다. 시험 절차와 로컬 결과는 D04에서 확인한다.
+
+## 5일차 등록과 검토 결과
+
+강의 5일차 자료의 산출물 요건(10·11·23쪽)과 대조한 결과다. 판단의 근거는 각 문서 본문에 있다. 이전 판은 [산출물 목록 v0.12](./register-v0.12.md)이다. [v0.11](./register-v0.11.md), [v0.10](./register-v0.10.md), [v0.9](./register-v0.9.md), [v0.8](./register-v0.8.md), [v0.7](./register-v0.7.md)과 [v0.6](./register-v0.6.md)도 보관되어 있다.
+
+| 산출물 | 강의 요건 (쪽) | 등록 상태 | 강의 대비 누락 | 과정 표 확인 |
+|---|---|---|---|---|
+| D09 기능 분해서 | 기능 표, 종류, 연결 R, 흐름, 입력·출력·실패 경로 (10·11쪽) | 초안 · 검토 대기 | R-08은 여유 식이 확정되었고, 직접 외곽 검사의 구현 방식과 기준 박스 B의 정의는 미확정이다. R-09·R-10은 계획 기능만 있고 구현·검증은 없다. R-11~R-14는 설계 목표다 | 해당 없음 |
+| D10 개념 설계서 | 후보 2~3개, 예/아니오/불확실, 선택·이유·위험 (10·11·16쪽) | 초안 · 검토 대기 · 선택 ③ (사용자 확정) | 선택 ③은 구현·측정이 없다. 후보 ①②는 배치 변형이다 | 해당 없음 |
+| D11 개발 환경 명세 | 운영체제, 파이썬 환경, 시뮬레이터, 주요 라이브러리, 모델 파일, 코드 작성 에이전트, 저장소 (22쪽 표의 7개 항목) | 승인 · v0.3 그대로 사용 | 코드 작성 에이전트와 저장소 행이 없다. 테스트 실행 방법은 22쪽 하단에서 환경의 적용 예로 설명한다. 저장소는 두 개를 쓰는데 과정 표는 '팀마다 하나'라고 적는다 | 미확인. 22쪽 예시와 별도로 실제 버전을 확정하는 과정 표는 확인하지 못했다. 강의 22쪽 값은 '숫자는 설명용 가상의 값'으로 표시되어 있다 |
+| 산출물 목록 | 4일차 결과 D06·D07·D08을 '초안'으로 등록 (8·10쪽) | 충족 | 장면 v0의 상태가 'XML 재로드 확인 · 검토 대기'이고 '초안'이 아니다 | 해당 없음 |
+| D02 팀 차터 | 1주차 상태 '승인' (8쪽) | 초안 · v0.7 (범위 문구에 설계 목표 기록 행 추가) | 강의 기준은 '승인', 등록은 '초안'이다. 확인 필요 | 해당 없음 |
+
+강의 제출 파일 4개(`docs/functions.md`, `docs/concept.md`, `docs/env.md`, `docs/register.md`)는 각각 D09, D10, D11, 산출물 목록에 대응한다 (강의 10·23쪽). README 문서 목록에 D09, D10, D11의 최신본 링크를 넣었다.

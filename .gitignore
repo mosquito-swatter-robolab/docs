@@ -16,6 +16,9 @@
 .aider.input.history
 .aider.tags.cache.v*/
 
+
+archive/
+
 # Editor settings and temporary files
 .vscode/
 .idea/
