@@ -13,7 +13,7 @@
 | 2 | D01 | 문제 정의서 | Problem Statement | 01 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.7 | D02, D03 | [문제 정의서](../problem-statement/problem-statement.md) |
 | 3 | D03 | 요구사항 명세 | PRD / SRS | 02 | gm · PM | gm 예정 | 초안 · 검토 대기 | v0.11 | R-01~R-14 | [요구사항 명세](../requirements/requirements.md) |
 | 4 | D06 | 시스템 구조·인터페이스 | System Architecture / ICD | 03 | gm · 설계 | gm 예정 | 초안 · 검토 대기 | v0.8 | R-01~R-14 | [시스템 구조](../architecture/architecture.md) |
-| 4 | D07 | 장면 구성표 | BOM 대응 | 03 | gm · 시뮬레이션 | gm 예정 | 초안 · 검토 대기 | v0.5 | R-01, R-02, R-04~R-07 | [장면 구성표](../scene-inventory/scene-inventory.md) |
+| 4 | D07 | 장면 구성표 | BOM 대응 | 03 | gm · 시뮬레이션 | gm 예정 | 제출본 · 검토 대기 | v0.5 | R-01, R-02, R-04~R-07 | [장면 구성표](../scene-inventory/scene-inventory.md) |
 | 4 | D08 | 안전 개념 | Safety Concept | 03 | gm · 시뮬레이션 | gm 예정 | 초안 · 검토 대기 | v0.9 | R-02, R-04~R-06, R-08, R-11~R-14 | [안전 개념](../safety-concept/safety-concept.md) |
 | 4 | 장면 v0 | MJCF, 스크린샷, 확인 출력 | MuJoCo 장면 | 03 | gm · 시뮬레이션 | gm 예정 | XML 재로드 확인 · 검토 대기 | `clearance` | D07, D08 | [XML](../scenes/bedroom-v0.xml) · [스크린샷](../scenes/bedroom-v0.png) · [확인 출력](../scenes/bedroom-v0-check.json) |
 | 5 | D04 | 테스트 시나리오·추적표 | Traceability Matrix | 02 | gm · QA | gm 예정 | 초안 · 검토 대기 | v0.10 | R-01~R-14 / T-01~T-24 | [테스트 계획](../test-plan/test-plan.md) |

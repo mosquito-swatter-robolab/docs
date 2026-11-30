@@ -1,6 +1,6 @@
 # D07 장면 구성표 | 야간 침실 모기 요격 시뮬레이션
 
-D07 · 장면 구성표 · 작성 gm(초안 보조 Codex) · 검토 gm 예정 · 상태 초안 · 버전 v0.5 · 개정일 2026-11-30 (개정 보조 haiku 5.5) · 관련 [D02](../charter/charter.md), [D03](../requirements/requirements.md), [D06](../architecture/architecture.md) · R-01, R-02, R-04~R-07 · T-01~T-06
+D07 · 장면 구성표 · 작성 gm(초안 보조 Codex) · 검토 gm 예정 · 상태 제출본 · 버전 v0.5 · 개정일 2026-11-30 (개정 보조 haiku 5.5) · 관련 [D02](../charter/charter.md), [D03](../requirements/requirements.md), [D06](../architecture/architecture.md) · R-01, R-02, R-04~R-07 · T-01~T-06
 
 ## 침실 장면 둘러보기
 
